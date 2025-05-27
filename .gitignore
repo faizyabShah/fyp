@@ -3,3 +3,4 @@ __pycache__
 backend/app/data
 reports
 sat_data
+config.bat
